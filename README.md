@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 🔭 I’m currently working on Building full-stack web apps with the MERN stack.<br>🌱 I’m currently learning TypeScript, Next.js, TailwindCSS, Full Stack and Data Structures & Algorithms as part of my MCA at GTU.<br>⚡ Fun fact I built an AI-powered app that reads screenshots and auto-fills your academic schedule — no typing needed! 🤖📚.
 
 
